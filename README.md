@@ -43,7 +43,8 @@
 ![image](https://github.com/2024-SMHRD-IS-CLOUD-2/Melodymap/assets/153692372/01b903c5-1127-40c4-8fcc-19cbabcc5187)
 
 # 🎈 팀원 소개
-![image](https://github.com/2024-SMHRD-IS-CLOUD-2/Melodymap/assets/153692372/e6968cc9-80d3-4b8f-aa1e-b7130ee70d3f)
+<img width="1765" height="891" alt="image" src="https://github.com/user-attachments/assets/1d380269-dd51-4b69-8367-e1d5ae4142c8" />
+
 
 # 💣 Trouble Shooting
 ![image](https://github.com/2024-SMHRD-IS-CLOUD-2/Melodymap/assets/153692372/9b0a104f-bfaa-42f7-ac71-46bbd8b0d858)
